@@ -29,8 +29,8 @@ RF17: O sistema deve permitir que o aluno realize sua inscrição em disciplinas
 
  Requisitos Não Funcionais (RNF)
 
-RNF01 (Segurança):** A comunicação com o servidor deve ser feita via HTTPS. As senhas devem ser armazenadas de forma criptografada (hash).
-RNF02 (Desempenho):** As páginas do sistema devem carregar em no máximo 3 segundos.
-RNF03 (Usabilidade):** O sistema deve possuir uma interface intuitiva e responsiva, adaptando-se a diferentes tamanhos de tela (desktop, tablet, mobile).
-RNF04 (Disponibilidade):** O sistema deve estar disponível 99.5% do tempo.
-RNF05 (Compatibilidade):** O sistema deve ser compatível com os principais navegadores do mercado (Google Chrome, Firefox, Safari, Edge).
+RNF01 (Segurança): A comunicação com o servidor deve ser feita via HTTPS. As senhas devem ser armazenadas de forma criptografada (hash).
+RNF02 (Desempenho): As páginas do sistema devem carregar em no máximo 3 segundos.
+RNF03 (Usabilidade): O sistema deve possuir uma interface intuitiva e responsiva, adaptando-se a diferentes tamanhos de tela (desktop, tablet, mobile).
+RNF04 (Disponibilidade): O sistema deve estar disponível 99.5% do tempo.
+RNF05 (Compatibilidade): O sistema deve ser compatível com os principais navegadores do mercado (Google Chrome, Firefox, Safari, Edge).
